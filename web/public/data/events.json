@@ -198,108 +198,6 @@
     "display_status": "진행중"
   },
   {
-    "id": "kopis:PF303596",
-    "name": "블루노트 도쿄 올스타 재즈 오케스트라 with LISA ONO 내한공연",
-    "description": "장르: 대중음악 · 공연장: 롯데콘서트홀 · 공연시간 안내: 수요일 ~ 목요일(19:30) · 관람연령: 만 7세 이상 · 런타임: 1시간 40분 · 티켓가격: R석 160,000원, S석 130,000원, A석 100,000원, B석 70,000원, C석 40,000원, 시야방해R 112,000원, 시야방해S 91,000원, 시야방해A 70,000원 · 출연진: 리사 오노, 에릭 미야시로, 마사토 혼다, 에이지로 나카가와, 센리 카와구치 등 · 예매처: 롯데콘서트홀 · 주최·주관: (재)CBS",
-    "event_type": "MusicEvent",
-    "themes": [
-      "공연"
-    ],
-    "start_date": "2026-12-02T00:00:00+09:00",
-    "end_date": "2026-12-03T23:59:59+09:00",
-    "application_start": null,
-    "application_end": null,
-    "status": "Scheduled",
-    "sido": "서울특별시",
-    "sigungu": null,
-    "venue": "롯데콘서트홀",
-    "address": "서울특별시 송파구 올림픽로 300 (신천동) 롯데월드몰 8층 롯데문화재단",
-    "geo_precision": "venue",
-    "lat": 37.5130605,
-    "lng": 127.10349500000007,
-    "age": "만 7세 이상",
-    "age_bands": [],
-    "audience": [],
-    "family_friendly": false,
-    "family_evidence": "근거 부족",
-    "experience_categories": [],
-    "experience_summary": null,
-    "is_experience": false,
-    "price": null,
-    "price_text": "R석 160,000원, S석 130,000원, A석 100,000원, B석 70,000원, C석 40,000원, 시야방해R 112,000원, 시야방해S 91,000원, 시야방해A 70,000원",
-    "duration_text": "1시간 40분",
-    "duration": "PT1H40M",
-    "link_status": "unchecked",
-    "link_checked_at": null,
-    "link_url": null,
-    "link_reason": "검증 기록 만료",
-    "offers": {
-      "url": "https://www.lotteconcerthall.com/product/performance/261233"
-    },
-    "booking_link_status": "blocked",
-    "booking_link_checked_at": null,
-    "booking_link_url": null,
-    "booking_link_reason": "신뢰 도메인 아님",
-    "organizer": "(재)CBS",
-    "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303596",
-    "image": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303596_261016_135100.jpg",
-    "source": "kopis",
-    "verification": null,
-    "confidence": null,
-    "display_status": "진행중"
-  },
-  {
-    "id": "kopis:PF303592",
-    "name": "부산시립 교향악단 기획 음악회, 세계 클래식 음악산책 Ⅳ [부산]",
-    "description": "장르: 서양음악(클래식) · 공연장: 부산문화회관 · 공연시간 안내: 목요일(19:30) · 관람연령: 만 7세 이상 · 티켓가격: 전석 10,000원 · 출연진: 백승현, 한이제 등 · 예매처: 부산문화/시민회관((재)부산문화회관) · 주최·주관: (재)부산문화회관",
-    "event_type": "MusicEvent",
-    "themes": [
-      "공연"
-    ],
-    "start_date": "2026-12-03T00:00:00+09:00",
-    "end_date": "2026-12-03T23:59:59+09:00",
-    "application_start": null,
-    "application_end": null,
-    "status": "Scheduled",
-    "sido": "부산광역시",
-    "sigungu": null,
-    "venue": "부산문화회관",
-    "address": null,
-    "geo_precision": "sido-centroid",
-    "lat": 35.1796,
-    "lng": 129.0756,
-    "age": "만 7세 이상",
-    "age_bands": [],
-    "audience": [],
-    "family_friendly": false,
-    "family_evidence": "근거 부족",
-    "experience_categories": [],
-    "experience_summary": null,
-    "is_experience": false,
-    "price": 10000,
-    "price_text": "전석 10,000원",
-    "duration_text": null,
-    "duration": null,
-    "link_status": "unchecked",
-    "link_checked_at": null,
-    "link_url": null,
-    "link_reason": "검증 기록 만료",
-    "offers": {
-      "url": "http://www.bscc.or.kr/01_perfor/?mcode=0401010200&mode=2&no=26885"
-    },
-    "booking_link_status": "blocked",
-    "booking_link_checked_at": null,
-    "booking_link_url": null,
-    "booking_link_reason": "HTTPS만 허용",
-    "organizer": "(재)부산문화회관",
-    "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303592",
-    "image": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303592_261016_134125.jpg",
-    "source": "kopis",
-    "verification": null,
-    "confidence": null,
-    "display_status": "예정"
-  },
-  {
     "id": "kopis:PF303607",
     "name": "크리스마스 콘서트 with 첼로댁: 지브리 & 디즈니 & 무비 [부산]",
     "description": "장르: 서양음악(클래식) · 공연장: 부산콘서트홀 · 공연시간 안내: 금요일(19:30) · 관람연령: 만 4세 이상 · 런타임: 2시간 · 티켓가격: 전석 60,000원 · 출연진: 조윤경, 손주앙 등 · 예매처: 놀유니버스 · 주최·주관: 두남재엔터테인먼트(주)",
@@ -339,7 +237,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014952"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "두남재엔터테인먼트(주)",
@@ -348,7 +246,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303387",
@@ -390,7 +288,7 @@
       "url": "https://ticket.yes24.com/Perf/60635"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "피비컴퍼니",
@@ -399,7 +297,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303337",
@@ -448,7 +346,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303612",
@@ -499,7 +397,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303549",
@@ -548,7 +446,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303571",
@@ -597,7 +495,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303587",
@@ -648,7 +546,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303225",
@@ -886,7 +784,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014726"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "네오아르케아티스트그룹",
@@ -937,7 +835,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014884"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(주)스테이지 원",
@@ -1088,7 +986,7 @@
       "url": "https://ticket.yes24.com/Perf/60619"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "낙동아트센터",
@@ -2331,7 +2229,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014399"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재)부천아트센터",
@@ -2531,7 +2429,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014516"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재)예술경영지원센터",
@@ -2631,7 +2529,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014740"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(주) 에스이십칠, (주)제이제이팩토리, S27M",
@@ -3025,7 +2923,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014713"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재)KBS교향악단",
@@ -3476,7 +3374,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014712"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(주)스톰프뮤직",
@@ -3972,7 +3870,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014389"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재) 천안문화재단(천안예술의전당)",
@@ -4123,7 +4021,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014978"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "멜론 심포니 오케스트라",
@@ -4472,7 +4370,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014555"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-02T14:58:29.353129Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "아트인뮤직 컴퍼니",
@@ -9015,7 +8913,7 @@
       "url": "https://www.changwon.go.kr/cwart/perform/program/view.do?idx=2756&mId=0101000000"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-11-26T01:41:53.242537Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": "https://www.changwon.go.kr/cwart/perform/program/view.do?idx=2756&mId=0101000000",
     "booking_link_reason": "연결 확인",
     "organizer": "창원시립교향악단, 창원시청",
@@ -10787,7 +10685,7 @@
       "url": "https://booking.naver.com/booking/12/bizes/1756352"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-11-26T01:41:53.242537Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": "https://booking.naver.com/booking/12/bizes/1756352",
     "booking_link_reason": "연결 확인",
     "organizer": "(재)안산문화재단(안산문화예술의전당), 경기문화재단, 아트온K (art on k)",
@@ -10985,7 +10883,7 @@
       "url": "https://booking.naver.com/booking/5/bizes/1749435"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-11-26T01:41:53.242537Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": "https://booking.naver.com/booking/5/bizes/1749435",
     "booking_link_reason": "연결 확인",
     "organizer": "KOCCA, 샤레이블",
@@ -11575,7 +11473,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014752"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-11-27T01:35:49.148717Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "벨라톤 심포니 (B.T.S, Bella Tone Symphony)",
@@ -11724,7 +11622,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014227"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-11-27T01:35:49.148717Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "종로노인종합복지관",
@@ -11873,7 +11771,7 @@
       "url": "http://www.ticketlink.co.kr/product/66055"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-11-26T01:41:53.242537Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": "https://www.ticketlink.co.kr/product/66055",
     "booking_link_reason": "연결 확인",
     "organizer": "(주)한전KPS, 한국전력공사, 한전KDN",
@@ -11924,7 +11822,7 @@
       "url": "http://www.ticketlink.co.kr/product/66236"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-11-26T01:41:53.242537Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": "https://www.ticketlink.co.kr/product/66236",
     "booking_link_reason": "연결 확인",
     "organizer": "대구NC앙상블(앙상블 DNCE)",
@@ -12126,7 +12024,7 @@
       "url": "https://ticket.yes24.com/Perf/60615"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-11-27T01:35:49.148717Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "전남광주통합특별시예술의전당 (구.광주예술의전당)",
@@ -12424,7 +12322,7 @@
       "url": "https://booking.naver.com/booking/12/bizes/1755811"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-11-26T01:41:53.242537Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": "https://booking.naver.com/booking/12/bizes/1755811",
     "booking_link_reason": "연결 확인",
     "organizer": "(재)예술경영지원센터",
@@ -13169,7 +13067,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014777"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-11-27T01:35:49.148717Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(주)카이트",
@@ -13369,7 +13267,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014956"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-11-27T01:35:49.148717Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(주)케이스타박스엔터테인먼트",
@@ -13518,7 +13416,7 @@
       "url": "https://ticket.yes24.com/Perf/60638"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-11-28T01:16:04.915828Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재)문화재단1963",
@@ -20317,7 +20215,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014701"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-11-26T01:41:53.242537Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "대전광역시청",
@@ -20417,7 +20315,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014885"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-11-26T01:41:53.242537Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "이든예술기획(주)",
@@ -20566,7 +20464,7 @@
       "url": "https://ticket.yes24.com/Perf/60607"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-11-26T01:41:53.242537Z",
+    "booking_link_checked_at": "2026-12-03T19:24:26.092776Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "울산광역시청",
@@ -21225,6 +21123,108 @@
     "organizer": null,
     "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303357",
     "image": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303357_261014_164051.jpg",
+    "source": "kopis",
+    "verification": null,
+    "confidence": null,
+    "display_status": "종료"
+  },
+  {
+    "id": "kopis:PF303596",
+    "name": "블루노트 도쿄 올스타 재즈 오케스트라 with LISA ONO 내한공연",
+    "description": "장르: 대중음악 · 공연장: 롯데콘서트홀 · 공연시간 안내: 수요일 ~ 목요일(19:30) · 관람연령: 만 7세 이상 · 런타임: 1시간 40분 · 티켓가격: R석 160,000원, S석 130,000원, A석 100,000원, B석 70,000원, C석 40,000원, 시야방해R 112,000원, 시야방해S 91,000원, 시야방해A 70,000원 · 출연진: 리사 오노, 에릭 미야시로, 마사토 혼다, 에이지로 나카가와, 센리 카와구치 등 · 예매처: 롯데콘서트홀 · 주최·주관: (재)CBS",
+    "event_type": "MusicEvent",
+    "themes": [
+      "공연"
+    ],
+    "start_date": "2026-12-02T00:00:00+09:00",
+    "end_date": "2026-12-03T23:59:59+09:00",
+    "application_start": null,
+    "application_end": null,
+    "status": "Scheduled",
+    "sido": "서울특별시",
+    "sigungu": null,
+    "venue": "롯데콘서트홀",
+    "address": "서울특별시 송파구 올림픽로 300 (신천동) 롯데월드몰 8층 롯데문화재단",
+    "geo_precision": "venue",
+    "lat": 37.5130605,
+    "lng": 127.10349500000007,
+    "age": "만 7세 이상",
+    "age_bands": [],
+    "audience": [],
+    "family_friendly": false,
+    "family_evidence": "근거 부족",
+    "experience_categories": [],
+    "experience_summary": null,
+    "is_experience": false,
+    "price": null,
+    "price_text": "R석 160,000원, S석 130,000원, A석 100,000원, B석 70,000원, C석 40,000원, 시야방해R 112,000원, 시야방해S 91,000원, 시야방해A 70,000원",
+    "duration_text": "1시간 40분",
+    "duration": "PT1H40M",
+    "link_status": "unchecked",
+    "link_checked_at": null,
+    "link_url": null,
+    "link_reason": "검증 기록 만료",
+    "offers": {
+      "url": "https://www.lotteconcerthall.com/product/performance/261233"
+    },
+    "booking_link_status": "blocked",
+    "booking_link_checked_at": null,
+    "booking_link_url": null,
+    "booking_link_reason": "신뢰 도메인 아님",
+    "organizer": "(재)CBS",
+    "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303596",
+    "image": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303596_261016_135100.jpg",
+    "source": "kopis",
+    "verification": null,
+    "confidence": null,
+    "display_status": "종료"
+  },
+  {
+    "id": "kopis:PF303592",
+    "name": "부산시립 교향악단 기획 음악회, 세계 클래식 음악산책 Ⅳ [부산]",
+    "description": "장르: 서양음악(클래식) · 공연장: 부산문화회관 · 공연시간 안내: 목요일(19:30) · 관람연령: 만 7세 이상 · 티켓가격: 전석 10,000원 · 출연진: 백승현, 한이제 등 · 예매처: 부산문화/시민회관((재)부산문화회관) · 주최·주관: (재)부산문화회관",
+    "event_type": "MusicEvent",
+    "themes": [
+      "공연"
+    ],
+    "start_date": "2026-12-03T00:00:00+09:00",
+    "end_date": "2026-12-03T23:59:59+09:00",
+    "application_start": null,
+    "application_end": null,
+    "status": "Scheduled",
+    "sido": "부산광역시",
+    "sigungu": null,
+    "venue": "부산문화회관",
+    "address": null,
+    "geo_precision": "sido-centroid",
+    "lat": 35.1796,
+    "lng": 129.0756,
+    "age": "만 7세 이상",
+    "age_bands": [],
+    "audience": [],
+    "family_friendly": false,
+    "family_evidence": "근거 부족",
+    "experience_categories": [],
+    "experience_summary": null,
+    "is_experience": false,
+    "price": 10000,
+    "price_text": "전석 10,000원",
+    "duration_text": null,
+    "duration": null,
+    "link_status": "unchecked",
+    "link_checked_at": null,
+    "link_url": null,
+    "link_reason": "검증 기록 만료",
+    "offers": {
+      "url": "http://www.bscc.or.kr/01_perfor/?mcode=0401010200&mode=2&no=26885"
+    },
+    "booking_link_status": "blocked",
+    "booking_link_checked_at": null,
+    "booking_link_url": null,
+    "booking_link_reason": "HTTPS만 허용",
+    "organizer": "(재)부산문화회관",
+    "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303592",
+    "image": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303592_261016_134125.jpg",
     "source": "kopis",
     "verification": null,
     "confidence": null,
