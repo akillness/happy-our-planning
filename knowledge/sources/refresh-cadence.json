@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-12-14T16:32:58.868512+09:00",
+  "generated_at": "2026-12-15T22:46:34.263710+09:00",
   "due_tiers": [
-    "daily",
-    "weekly"
+    "daily"
   ],
   "schedule": "single daily cron 03:00 KST (C11)"
 }
