@@ -486,7 +486,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014399"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-17T21:54:51.488727Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재)부천아트센터",
@@ -495,7 +495,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303328",
@@ -544,7 +544,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303398",
@@ -593,7 +593,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303619",
@@ -644,7 +644,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303279",
@@ -686,7 +686,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014516"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-17T21:54:51.488727Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재)예술경영지원센터",
@@ -695,7 +695,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303546",
@@ -744,7 +744,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303620",
@@ -786,7 +786,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014740"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-17T21:54:51.488727Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(주) 에스이십칠, (주)제이제이팩토리, S27M",
@@ -795,7 +795,7 @@
     "source": "kopis",
     "verification": null,
     "confidence": null,
-    "display_status": "예정"
+    "display_status": "진행중"
   },
   {
     "id": "kopis:PF303207",
@@ -1180,7 +1180,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014713"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-17T21:54:51.488727Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재)KBS교향악단",
@@ -1631,7 +1631,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014712"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-17T21:54:51.488727Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(주)스톰프뮤직",
@@ -2127,7 +2127,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014389"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-17T21:54:51.488727Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재) 천안문화재단(천안예술의전당)",
@@ -2278,7 +2278,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014978"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-17T21:54:51.488727Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "멜론 심포니 오케스트라",
@@ -2627,7 +2627,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014555"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-17T21:54:51.488727Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "아트인뮤직 컴퍼니",
@@ -4096,7 +4096,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012913"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-16T08:24:48.257432Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "림스타악기앙상블",
@@ -4441,7 +4441,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014875"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-16T08:24:48.257432Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "극단 빈-공간",
@@ -7119,7 +7119,7 @@
       "url": "https://www.changwon.go.kr/cwart/perform/program/view.do?idx=2756&mId=0101000000"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-12-11T09:01:33.304465Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": "https://www.changwon.go.kr/cwart/perform/program/view.do?idx=2756&mId=0101000000",
     "booking_link_reason": "연결 확인",
     "organizer": "창원시립교향악단, 창원시청",
@@ -8891,7 +8891,7 @@
       "url": "https://booking.naver.com/booking/12/bizes/1756352"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-12-11T09:01:33.304465Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": "https://booking.naver.com/booking/12/bizes/1756352",
     "booking_link_reason": "연결 확인",
     "organizer": "(재)안산문화재단(안산문화예술의전당), 경기문화재단, 아트온K (art on k)",
@@ -9089,7 +9089,7 @@
       "url": "https://booking.naver.com/booking/5/bizes/1749435"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-12-11T09:01:33.304465Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": "https://booking.naver.com/booking/5/bizes/1749435",
     "booking_link_reason": "연결 확인",
     "organizer": "KOCCA, 샤레이블",
@@ -9977,7 +9977,7 @@
       "url": "http://www.ticketlink.co.kr/product/66055"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-12-11T09:01:33.304465Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": "https://www.ticketlink.co.kr/product/66055",
     "booking_link_reason": "연결 확인",
     "organizer": "(주)한전KPS, 한국전력공사, 한전KDN",
@@ -10028,7 +10028,7 @@
       "url": "http://www.ticketlink.co.kr/product/66236"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-12-11T09:01:33.304465Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": "https://www.ticketlink.co.kr/product/66236",
     "booking_link_reason": "연결 확인",
     "organizer": "대구NC앙상블(앙상블 DNCE)",
@@ -10528,7 +10528,7 @@
       "url": "https://booking.naver.com/booking/12/bizes/1755811"
     },
     "booking_link_status": "verified",
-    "booking_link_checked_at": "2026-12-11T09:01:33.304465Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": "https://booking.naver.com/booking/12/bizes/1755811",
     "booking_link_reason": "연결 확인",
     "organizer": "(재)예술경영지원센터",
@@ -12065,7 +12065,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014471"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-15T13:46:12.458144Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재) 화성시문화관광재단, 화성시청",
@@ -13357,7 +13357,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014623"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-15T13:46:12.458144Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "푸르지오아트홀",
@@ -13751,7 +13751,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014682"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-16T08:24:48.257432Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "케이클래식스테이지(K-CLASSIC STAGE)",
@@ -14443,7 +14443,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014828"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-16T08:24:48.257432Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "아트뱅크코레아",
@@ -15292,7 +15292,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014666"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-16T08:24:48.257432Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "남양성모성지",
@@ -16831,7 +16831,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013816"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-15T13:46:12.458144Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(재)영등포문화재단, (주)네오프로덕션",
@@ -17380,7 +17380,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014203"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-15T13:46:12.458144Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "(주)에이바운드엔터테인먼트(ABOUND)",
@@ -17923,7 +17923,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014629"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-15T13:46:12.458144Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "한국우쿨렐레교육협회",
@@ -18470,7 +18470,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014701"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-16T08:24:48.257432Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "대전광역시청",
@@ -18570,7 +18570,7 @@
       "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014885"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-16T08:24:48.257432Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "이든예술기획(주)",
@@ -18719,7 +18719,7 @@
       "url": "https://ticket.yes24.com/Perf/60607"
     },
     "booking_link_status": "blocked",
-    "booking_link_checked_at": "2026-12-16T08:24:48.257432Z",
+    "booking_link_checked_at": "2026-12-18T21:44:46.276964Z",
     "booking_link_url": null,
     "booking_link_reason": "신뢰 도메인 아님",
     "organizer": "울산광역시청",
