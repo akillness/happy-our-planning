@@ -97,7 +97,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303494"
     },
     "0744f9a7177a381decc25142415f675812d95a556153beb0251d5be2504cebc0": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -163,7 +163,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303416"
     },
     "0da68be51a042b8e0b7b768666d8b6287373b03e91a1020432f571cb65bd0aad": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -205,7 +205,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303311"
     },
     "10440198669ce299f6de112304c78be7951e4d17c0e620cc3f5ef12197348e0f": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -277,7 +277,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303179"
     },
     "141a484267f2d7f00df7a042a7c01d2e2484185efd00c4c4133344fcccbabd86": {
-      "link_checked_at": "2026-12-19T21:01:58.234044Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -295,7 +295,7 @@
       "link_url": null
     },
     "153e48b0b1f7458456be312dd482e9ea71d2d7028409071443bc781b955becb9": {
-      "link_checked_at": "2026-12-19T21:01:58.234044Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -373,7 +373,7 @@
       "link_url": null
     },
     "1b884eeb9e91f00701653a5824cfd59c15cf08119b260fb30496e1c9bc658a0d": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "HTTPS만 허용",
       "link_status": "blocked",
       "link_url": null
@@ -451,7 +451,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303171"
     },
     "215bae86a678af6364759c4309c637bb73563b0361939514d0e6e5d2135e180a": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://classicbusan.busan.go.kr/product/performance/253339"
@@ -559,7 +559,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303113"
     },
     "296ba4ffdbbc10bdd3c98f5a17ce22d37d139d84aa4aec7b76faf14dd387155f": {
-      "link_checked_at": "2026-12-19T21:01:58.234044Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -691,7 +691,7 @@
       "link_url": null
     },
     "383816dcdb018479438744a1566ec75ea6676204837a342bb786012a3c4977a3": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://www.jejusi.go.kr/acenter/show/perf/view.do?showId=1708"
@@ -745,7 +745,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303230"
     },
     "3b250872c8f435fa8864d4b4438d25c72511f93fdf49a701e058a8c65f09378b": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://www.ticketlink.co.kr/product/65950"
@@ -847,7 +847,7 @@
       "link_url": null
     },
     "4238dd39ca538dffef15e5deacbef32c0623075998776febfd475aed20be6cf8": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "비표준 포트 차단",
       "link_status": "blocked",
       "link_url": null
@@ -901,7 +901,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303224"
     },
     "48c4edf3f3482ebd6b7be25b4511b04068a9eef9c61aee7c19dd5ad17eaa7c87": {
-      "link_checked_at": "2026-12-16T23:53:06.621376Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -913,7 +913,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303196"
     },
     "499c52a9bf8e9399df8dd8230e4a07b4eed343b6b3d7926769643c1874047ea4": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://theater.arko.or.kr/product/performance/259582"
@@ -1045,7 +1045,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303206"
     },
     "5244b24f5b5ae54a633cfeed7e44a57d5fd875c480f70f42b0864cfbb4a8ceda": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://www.ticketlink.co.kr/product/66255"
@@ -1129,7 +1129,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303496"
     },
     "5a3590c940ade91c58474c0ded1023df25059d5543a1c4613e2d9062e258a6ff": {
-      "link_checked_at": "2026-12-19T21:01:58.234044Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -1219,7 +1219,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303373"
     },
     "60290f130922896f0278dd9c20eb5c2003c53954dd9245cbf12e41e01b26c5fc": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "접근 확인 필요",
       "link_status": "unverified",
       "link_url": null
@@ -1261,7 +1261,7 @@
       "link_url": "https://booking.naver.com/booking/12/bizes/1753711"
     },
     "6455bb1042e3beeb4bce6e62cbcdbcec1bcf28ae14353b7e226ac7a5829e5844": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -1399,7 +1399,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303385"
     },
     "6c8a595f7f2d2eb858019691419134d977c806ee68427776dcc2776f3e803e58": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://www.ticketlink.co.kr/product/66260"
@@ -1411,7 +1411,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303108"
     },
     "6ce915226d8e1b4b9b1eb996c0d6991c3a4b81eca3e897d238eddcc7cd489750": {
-      "link_checked_at": "2026-12-19T21:01:58.234044Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -1459,7 +1459,7 @@
       "link_url": null
     },
     "6fe54d5b222bb52a04f573d2c59df5c2ae1c305d6857128652ddf7c575b5d7e8": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://www.ticketlink.co.kr/product/66273"
@@ -1651,13 +1651,13 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303259"
     },
     "7d680e3f64d542f044aa8ceaa179f6654f91f574719fc01ba8306fdf7a464eee": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://www.ticketlink.co.kr/product/66208"
     },
     "7db508b63613130226ceb6eed1a0a8866edb55da509c12398a947727bf14255e": {
-      "link_checked_at": "2026-12-19T21:01:58.234044Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -1687,7 +1687,7 @@
       "link_url": null
     },
     "80240909f4b1038f1846bd35bb444b9166cdf84bfad60b4913b8ed56fe3fcae8": {
-      "link_checked_at": "2026-12-16T23:53:06.621376Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -1741,7 +1741,7 @@
       "link_url": null
     },
     "83a76c84e2b526a17435b09cd5e47bd9af4f283cd83f5988ab866887f6550fa5": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://www.ticketlink.co.kr/product/66198"
@@ -1849,7 +1849,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303281"
     },
     "8a56489a3e28f259f01cb9869d0595f52b343fa66a4c3ae2aef926146f4530db": {
-      "link_checked_at": "2026-12-16T23:53:06.621376Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -1927,7 +1927,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303213"
     },
     "8fdb443d5c55ee4e9a9d25824df2777c5e48fffb3beb60d3cbe1e2b6a255d6e4": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -2251,13 +2251,13 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303293"
     },
     "ae24447837b25134cba8f0c72e270fe701448f14629b43e05b1c1300766f62b3": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
     },
     "ae2f2257dcc6b0c75a6ee9c7060eedeb56aab1baa715151de79fa4646e66c00d": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://booking.naver.com/booking/12/bizes/1749866"
@@ -2347,7 +2347,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303159"
     },
     "b46d2d9bb0b8c2e5b7405a5e980c5f6b806e9ba86781390cbbdd6da13ef2ae6a": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -2545,7 +2545,7 @@
       "link_url": null
     },
     "c5dcb00fbc1a1d0502683fd9badb599e8bf9fe117cca790c899d86d05b54a49d": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -2641,7 +2641,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303361"
     },
     "cada125f1ea179d9888d03e816e6b6907a208f6ef4b4bf6fc8e0d0f86fc53809": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -2749,7 +2749,7 @@
       "link_url": null
     },
     "d4fe778c2e7ef7a2f2f4010584e9b63b7b3a805214850e72711f3ca9e4a5627b": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://booking.naver.com/booking/12/bizes/1755724"
@@ -2797,7 +2797,7 @@
       "link_url": "https://booking.naver.com/booking/12/bizes/1756919"
     },
     "d84d63787f6604d15e718eff197641eccf9eb949776882a771683bf7fdc7bd86": {
-      "link_checked_at": "2026-12-19T21:01:58.234044Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -2989,7 +2989,7 @@
       "link_url": null
     },
     "e3239ff26854ba18212fcdc2525c9a413f11388bc17494150eab72dbfe20d706": {
-      "link_checked_at": "2026-12-16T23:53:06.621376Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -3007,7 +3007,7 @@
       "link_url": null
     },
     "e4a1dfe38097069efe24d4b081fc0b48af6283bc48e0706a5a2b670cbb806068": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37740&menuNo=200320"
@@ -3115,7 +3115,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303376"
     },
     "f0a3760e7a1a9fe8b80f2048339c6e69992d5550eaa8c22f646dd50fea3aa7ee": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -3139,7 +3139,7 @@
       "link_url": null
     },
     "f1f7b357259bdb1d4ee5e88d47d00c9c8d75192390d5f694a6848b1cd6b64d5b": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -3223,7 +3223,7 @@
       "link_url": "https://booking.naver.com/booking/12/bizes/1755197"
     },
     "f5912ceb5503ee7484e15e9a6d2bb5bac77aba3e4577ff34134bdad546d11561": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -3235,7 +3235,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303451"
     },
     "f74803e6d9619477f81a843b33bd6a6a1ae814b0da56beb233fe1ad01f54cd4d": {
-      "link_checked_at": "2026-12-13T07:25:00.662261Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "연결 확인",
       "link_status": "verified",
       "link_url": "https://www.ticketlink.co.kr/product/66259"
@@ -3295,7 +3295,7 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303187"
     },
     "f967e59353d14d4b4714608f03ffce617bb0d764331b6ae49b8d9604233077c6": {
-      "link_checked_at": "2026-12-17T21:54:51.488727Z",
+      "link_checked_at": "2026-12-20T21:19:02.377524Z",
       "link_reason": "신뢰 도메인 아님",
       "link_status": "blocked",
       "link_url": null
@@ -3397,6 +3397,6 @@
       "link_url": "https://kopis.or.kr/por/db/pblprfr/pblprfrView.do?mt20id=PF303168"
     }
   },
-  "generated_at": "2026-12-19T21:01:58.234044Z",
+  "generated_at": "2026-12-20T21:19:02.377524Z",
   "version": 1
 }
